@@ -1,0 +1,65 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>BarberiaProyect_Net</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DukeBarberShop</AssemblyName>
+    <ApplicationIcon>DukeImgNew.ico</ApplicationIcon>
+    <Company>DukeBarberShop</Company>
+    <Product>DukeApp</Product>
+    <Authors>Lautaro Maldonado</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="C:\Users\Lauty\.nuget\packages\af.dataaccessor\2.0.2\contentFiles\any\net6.0\Icons\Icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AF.DataAccessor" Version="2.0.2" />
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.1" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Dominio\Dominio.csproj" />
+    <ProjectReference Include="..\Negocio\Negocio.csproj" />
+    <ProjectReference Include="..\ViewModels\ViewModels.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EditorConfigFiles Remove="C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\.editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="frmEditarInsumo.cs~RF50e09440.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="DukeImgNew.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\.editorconfig" />
+  </ItemGroup>
+
+</Project>

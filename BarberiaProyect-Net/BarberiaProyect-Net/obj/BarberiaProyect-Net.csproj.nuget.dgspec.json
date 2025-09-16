@@ -1,0 +1,160 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net.csproj",
+        "projectName": "DukeBarberShop",
+        "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net.csproj",
+        "packagesPath": "C:\\Users\\Lauty\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\BarberiaProyect-Net\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Lauty\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj": {
+                "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj"
+              },
+              "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Negocio\\Negocio.csproj": {
+                "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Negocio\\Negocio.csproj"
+              },
+              "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj": {
+                "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "AF.DataAccessor": {
+              "target": "Package",
+              "version": "[2.0.2, )"
+            },
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj",
+        "projectName": "Dominio",
+        "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Negocio\\Negocio.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Negocio\\Negocio.csproj",
+        "projectName": "Negocio",
+        "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Negocio\\Negocio.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj": {
+                "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\Dominio\\Dominio.csproj"
+              },
+              "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj": {
+                "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj",
+        "projectName": "ViewModels",
+        "projectPath": "C:\\Users\\Lauty\\Documents\\BarberiaProyect-Net\\BarberiaProyect-Net\\ViewModels\\ViewModels.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    }
+  }
+}
