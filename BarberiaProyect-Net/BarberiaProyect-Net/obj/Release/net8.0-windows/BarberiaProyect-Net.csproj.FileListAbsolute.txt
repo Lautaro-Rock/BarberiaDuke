@@ -117,3 +117,4 @@ C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect
 C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\obj\Release\net8.0-windows\DukeBarberShop.pdb
 C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\obj\Release\net8.0-windows\BarberiaProyect-Net.genruntimeconfig.cache
 C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\obj\Release\net8.0-windows\ref\DukeBarberShop.dll
+C:\Users\Lauty\Documents\BarberiaProyect-Net\BarberiaProyect-Net\BarberiaProyect-Net\obj\Release\net8.0-windows\BarberiaProyect-Net.sourcelink.json

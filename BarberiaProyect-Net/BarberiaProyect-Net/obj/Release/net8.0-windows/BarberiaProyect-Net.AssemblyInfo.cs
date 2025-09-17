@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DukeBarberShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c7f42e140014d64bd1c24cf38361d72dd208f0d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("DukeApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DukeBarberShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

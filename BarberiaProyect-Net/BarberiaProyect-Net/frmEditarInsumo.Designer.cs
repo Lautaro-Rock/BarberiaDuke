@@ -148,7 +148,6 @@
             EditInsumoStock.Name = "EditInsumoStock";
             EditInsumoStock.Size = new Size(247, 23);
             EditInsumoStock.TabIndex = 10;
-            EditInsumoStock.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // EditInsumoFecha
             // 

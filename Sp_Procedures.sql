@@ -202,12 +202,12 @@ END
 
 GO
 --EDITAR INSUMO
-CREATE PROCEDURE sp_EditarInsumo
+ALTER PROCEDURE sp_EditarInsumo
 @IdInsumo INT,
 @NombreInsumo NVARCHAR(50)=NULL,
 @MarcaInsumo NVARCHAR(50)=NULL,
-@Precio DECIMAL,
-@Stock INT,
+@Precio DECIMAL=0,
+@Stock INT=0,
 @FechaIngreso DATE
 AS
 BEGIN
@@ -217,8 +217,8 @@ BEGIN TRANSACTION
 IF NOT EXISTS(SELECT 1 FROM Insumo WHERE idInsumo=@IdInsumo)
 THROW 50001,'Error en la base de datos insumo no encontrado',1;
 
-UPDATE Insumo SET NombreInsumo=ISNULL(@NombreInsumo,NombreInsumo),Marca=ISNULL(@MarcaInsumo,Marca),Precio=@Precio,Stock=@Stock,FechaIngreso=@FechaIngreso Where idInsumo=@IdInsumo;
-
+UPDATE Insumo
+SET NombreInsumo = ISNULL(@NombreInsumo,NombreInsumo),Marca= ISNULL(@MarcaInsumo,Marca), Precio= CASE WHEN @Precio = 0 THEN Precio ELSE @Precio END, Stock = CASE WHEN @Stock = 0 THEN Stock ELSE @Stock END,FechaIngreso= @FechaIngreso WHERE idInsumo = @IdInsumo;
 COMMIT TRANSACTION
 END TRY
 BEGIN CATCH
@@ -261,13 +261,13 @@ GO
 ALTER PROCEDURE sp_EditarServicio
 @IdTipoCorte INT,
 @NombreServicio NVARCHAR(50)=NULL,
-@PrecioServicio DECIMAL(10,2) = NULL
+@PrecioServicio DECIMAL(10,2) = 0
 AS
 BEGIN
 BEGIN TRY
 BEGIN TRANSACTION
 
-UPDATE TipoCorte SET NombreCorte=ISNULL(@NombreServicio,NombreCorte),PrecioCorte=ISNULL(@PrecioServicio,PrecioCorte) WHERE idTipoCorte=@IdTipoCorte;
+UPDATE TipoCorte SET NombreCorte=ISNULL(@NombreServicio,NombreCorte),PrecioCorte=CASE WHEN @PrecioServicio=0 THEN PrecioCorte ELSE @PrecioServicio END WHERE idTipoCorte=@IdTipoCorte;
 
 COMMIT TRANSACTION
 END TRY
@@ -331,9 +331,9 @@ DECLARE @InsumoUsadoGuantes INT = 2;
 
 IF EXISTS (SELECT 1 FROM TipoCorte WHERE (NombreCorte LIKE '%Corte%' OR NombreCorte LIKE '%corte%') AND idTipoCorte = @idTipoCorte)
 BEGIN
-UPDATE Insumo SET Stock = Stock - @InsumoUsado WHERE IdInsumo = ( SELECT TOP 1 IdInsumo  FROM Insumo WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%navaja%' OR NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%navajas%' ORDER BY FechaIngreso ASC);
-UPDATE Insumo SET Stock = Stock - @InsumoUsadoGuantes WHERE IdInsumo = ( SELECT TOP 1 IdInsumo  FROM Insumo WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%guante%' OR NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%guantes%' ORDER BY FechaIngreso ASC);
-UPDATE Insumo SET Stock = Stock - @InsumoUsado WHERE IdInsumo = ( SELECT TOP 1 IdInsumo  FROM Insumo WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%cuello%' OR NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%cuellos%' ORDER BY FechaIngreso ASC);
+UPDATE Insumo SET Stock = Stock - @InsumoUsado WHERE IdInsumo = ( SELECT TOP 1 IdInsumo  FROM Insumo WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%navaja%' OR NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%navajas%' AND Activo=1 ORDER BY FechaIngreso ASC);
+UPDATE Insumo SET Stock = Stock - @InsumoUsadoGuantes WHERE IdInsumo = (SELECT TOP 1 IdInsumo   FROM Insumo  WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%guant%' AND Activo=1 ORDER BY FechaIngreso ASC);
+UPDATE Insumo SET Stock = Stock - @InsumoUsado WHERE IdInsumo = ( SELECT TOP 1 IdInsumo  FROM Insumo WHERE NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%cuello%' OR NombreInsumo COLLATE Latin1_General_CI_AI LIKE '%cuellos%' AND Activo=1 ORDER BY FechaIngreso ASC);
 END
 
 IF NOT EXISTS(SELECT 1 FROM Cliente WHERE idCliente=@idCliente)
@@ -798,7 +798,7 @@ C.Nombre AS Cliente,
 C.Telefono AS Telefono,
 C.FechaRegistro AS Registro
 FROM Cliente AS C 
-WHERE Activo=1 ORDER BY C.Nombre;
+WHERE Activo=1 ORDER BY idCliente ASC;
 
     END TRY
     BEGIN CATCH

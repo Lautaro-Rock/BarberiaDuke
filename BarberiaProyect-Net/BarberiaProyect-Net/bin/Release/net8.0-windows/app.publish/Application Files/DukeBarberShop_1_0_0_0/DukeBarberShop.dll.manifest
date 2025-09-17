@@ -162,22 +162,22 @@
       <dsig:DigestValue>Z5WDKBtcAFabcL+lhKZzFCbrp6hxDdvaNCk2E5cKFok=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="DukeBarberShop.dll" size="5036544">
+  <file name="DukeBarberShop.dll" size="5039104">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>5FNtVD5FqNc7h+iYke2KuhuJVBinnXnNgyTHQQXV/gA=</dsig:DigestValue>
+      <dsig:DigestValue>pInwbhX02+8QH6SRYV7bdCJ5jDEjc8tYSlF9gl/MSCk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="DukeBarberShop.exe" size="295424">
+  <file name="DukeBarberShop.exe" size="294912">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>XZJgUMipipNBCp/BsB9LdocAlYob2bt6BT9GleskMS8=</dsig:DigestValue>
+      <dsig:DigestValue>V/5uEjvtv3egOdoK3xsx7pF4UOopSpNcCV99eUFQwqE=</dsig:DigestValue>
     </hash>
   </file>
   <file name="DukeBarberShop.runtimeconfig.json" size="515">
@@ -477,13 +477,13 @@
       <dsig:DigestValue>qdyhtCvIdflmt4ssCIDmK4OPDtZWcWbX8fB65LduxL8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Negocio.dll" size="18944">
+  <file name="Negocio.dll" size="20480">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Qw2zzZD+qtuALPA/l95lOPPIP8BtVbYuU+SGpFaJHJY=</dsig:DigestValue>
+      <dsig:DigestValue>pkMYg6MunO6A3PrTgBuyYUpdF+xw40mDJSgi8EGDPP0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="pl\Microsoft.Data.SqlClient.resources.dll" size="266872">
@@ -720,13 +720,13 @@
       <dsig:DigestValue>OBLvo24GF5AKC9V8YX67PbcoYylJp4o7s58S/TvKG8c=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="ViewModels.dll" size="6656">
+  <file name="ViewModels.dll" size="7168">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3YTCC6fyZO6SuP5kPM0Inv8nQT5BT1CmB3T+nYSMHeI=</dsig:DigestValue>
+      <dsig:DigestValue>0oaOgntqMsXeZWShlOC2BeLHjgCOAz0IDMrXOs/Yyp4=</dsig:DigestValue>
     </hash>
   </file>
   <file name="zh-Hans\Microsoft.Data.SqlClient.resources.dll" size="225936">
